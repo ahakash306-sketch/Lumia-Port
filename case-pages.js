@@ -61,7 +61,7 @@ window.originalCasePages = {
 </div>
 <section class="kriyam-research" aria-labelledby="kriyam-research">
   <div class="kriyam-section-heading">
-    <p class="kriyam-eyebrow">Phase 2 · Nov–Dec 2026</p>
+    <p class="kriyam-eyebrow">Phase 2 · 2026</p>
     <h2 id="kriyam-research" tabindex="-1">the Research</h2>
   </div>
   <div class="kriyam-prose">
@@ -118,7 +118,7 @@ window.originalCasePages = {
     <div><h4>Positioning</h4><p>Product names and claims inconsistent across materials</p></div>
   </div>
   <figure class="kriyam-figure"><img src="assets/images/kriyam-roadmap.webp" alt="Twelve growth paths grouped across now, next and later, with compliance evidence and faster review highlighted." loading="lazy"><figcaption>The two highlighted paths — an evidence pack for compliance and a faster review screen — serve the open seats first.</figcaption></figure>
-  <h3>What not to build</h3>
+  /*<h3>What not to build</h3>
   <div class="kriyam-priorities">
     <h4>Identity models head-to-head with specialists</h4>
     <p>Treat face match and liveness as supporting checks, or plug in a provider.</p>
@@ -128,7 +128,7 @@ window.originalCasePages = {
     <p>Keep motor on templates and document checks until a pilot proves demand.</p>
   </div>
   <h3>What's next</h3>
-  <p>Every hypothesis goes to interviews: 2–3 per persona across at least two clients and two verticals, starting with the daily users — reviewers, managers, field and video executives — because they decide whether the product sticks.</p>
+  <p>Every hypothesis goes to interviews: 2–3 per persona across at least two clients and two verticals, starting with the daily users — reviewers, managers, field and video executives — because they decide whether the product sticks.</p> */
 </section>
 <div class="kriyam-section-heading"><h2>the Outcome</h2></div>
 <div class="kriyam-outcome"><img alt="Kriyam mobile application screens" src="assets/images/app.webp" loading="lazy"></div>
