@@ -57,7 +57,7 @@ window.originalCasePages = {
 <div class="kriyam-prose">
   <p>As Product Designer I shaped Kriyam.ai from concept to launch with a PM, a dev lead, a UI designer, three developers and a QA engineer.</p>
   <p>The PM set the features; I owned research and discovery — user context, workflow mapping and the simplest path through each problem. I stayed in the build with developers, reviewing and iterating as implementation surfaced new constraints, and refined design and code with QA when edge cases broke.</p>
-  <p>In late 2026 I extended that role into a dedicated research phase, covered below.</p>
+  <p>In 2026 I extended that role into a dedicated research phase, covered below.</p>
 </div>
 <section class="kriyam-research" aria-labelledby="kriyam-research">
   <div class="kriyam-section-heading">
@@ -149,9 +149,9 @@ window.originalCasePages = {
 </div>
 `,
     facts: [
-      ["Industry", "BFSI — Banking, Financial Services &amp; Insurance"],
-      ["Timeline", "2023–2026<br>Research phase, Nov–Dec 2026"],
-      ["Platform", "Web<br>Desktop app<br>Mobile app (iOS &amp; Android)"],
+      ["Industry", "BFSI & NBFC"],
+      ["Timeline", "2023–2026<br>Research phase, 2026"],
+      ["Platform", "Web App, Desktop App<br>Mobile App (iOS &amp; Android)"],
       ["My Role", "Product Designer"],
       ["Stakeholders", "BFSI &amp; NBFCs<br>Operations &amp; Compliance<br>Verification agencies"],
     ],
