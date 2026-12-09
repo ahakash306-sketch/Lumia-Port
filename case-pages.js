@@ -55,7 +55,7 @@ window.originalCasePages = {
 </div>
 <div class="kriyam-section-heading"><h2>Role &amp; Team</h2></div>
 <div class="kriyam-prose">
-  <p>As Senior UI/UX Designer I shaped Kriyam.ai from concept to launch with a PM, a dev lead, a UI designer, three developers and a QA engineer.</p>
+  <p>As Product Designer I shaped Kriyam.ai from concept to launch with a PM, a dev lead, a UI designer, three developers and a QA engineer.</p>
   <p>The PM set the features; I owned research and discovery — user context, workflow mapping and the simplest path through each problem. I stayed in the build with developers, reviewing and iterating as implementation surfaced new constraints, and refined design and code with QA when edge cases broke.</p>
   <p>In late 2026 I extended that role into a dedicated research phase, covered below.</p>
 </div>
