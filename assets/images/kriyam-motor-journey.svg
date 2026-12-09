@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="792" viewBox="0 0 1310 792" font-family="system-ui,sans-serif"><title>In OD the surveyor decides; in TP and theft, an investigation does</title><defs><marker id="arr" markerWidth="6" markerHeight="6" refX="10" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#58584f"/></marker></defs><rect width="1310" height="792" rx="36" fill="#121212"/>
+<text x="74" y="91" font-size="25" font-weight="700" fill="#eee" >In OD the surveyor decides; in TP and theft, an investigation does</text>
+<text x="74" y="125" font-size="19" font-weight="400" fill="#bbb" >Main steps by claim type; the highlighted step is where the claim is decided</text>
+<text x="74" y="178" font-size="22" font-weight="650" fill="#eee" >Own damage (OD)</text>
+<path d="M283 238h29" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<rect x="74" y="196" width="209" height="85" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="93" y="232" font-size="20" font-weight="650" fill="#eee" >Intimation</text>
+<text x="93" y="259" font-size="19" font-weight="400" fill="#bbb" >claim reported</text>
+<path d="M521 238h29" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<rect x="312" y="196" width="209" height="85" rx="13" fill="#162230" stroke="#479afa" stroke-width="3"/>
+<text x="331" y="232" font-size="20" font-weight="650" fill="#eee" >Survey or app</text>
+<text x="331" y="259" font-size="19" font-weight="400" fill="#bbb" >app if under ₹50k</text>
+<path d="M759 238h29" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<rect x="550" y="196" width="209" height="85" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="569" y="232" font-size="20" font-weight="650" fill="#eee" >Survey report</text>
+<text x="569" y="259" font-size="19" font-weight="400" fill="#bbb" >within 15 days</text>
+<path d="M997 238h29" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<rect x="788" y="196" width="209" height="85" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="807" y="232" font-size="20" font-weight="650" fill="#eee" >Decision</text>
+<text x="807" y="259" font-size="19" font-weight="400" fill="#bbb" >within 7 days</text>
+<rect x="1026" y="196" width="209" height="85" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="1045" y="232" font-size="20" font-weight="650" fill="#eee" >Garage repair</text>
+<text x="1045" y="259" font-size="19" font-weight="400" fill="#bbb" >cashless or paid</text>
+<circle cx="81" cy="307" r="6" fill="#ff8080"/>
+<text x="97" y="314" font-size="19" font-weight="400" fill="#bbb" >Fraud enters: staged or old damage, reused photos, inflated garage bills, surveyor collusion</text>
+<text x="74" y="374" font-size="22" font-weight="650" fill="#eee" >Third party (TP)</text>
+<path d="M283 434h29" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<rect x="74" y="392" width="209" height="85" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="93" y="428" font-size="20" font-weight="650" fill="#eee" >Accident</text>
+<text x="93" y="455" font-size="19" font-weight="400" fill="#bbb" >FIR filed</text>
+<path d="M521 434h29" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<rect x="312" y="392" width="209" height="85" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="331" y="428" font-size="20" font-weight="650" fill="#eee" >MACT petition</text>
+<text x="331" y="455" font-size="19" font-weight="400" fill="#bbb" >claimant files</text>
+<path d="M759 434h29" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<rect x="550" y="392" width="209" height="85" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="569" y="428" font-size="20" font-weight="650" fill="#eee" >Insurer notice</text>
+<text x="569" y="455" font-size="19" font-weight="400" fill="#bbb" >defence opens</text>
+<path d="M997 434h29" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<rect x="788" y="392" width="209" height="85" rx="13" fill="#162230" stroke="#479afa" stroke-width="3"/>
+<text x="807" y="428" font-size="20" font-weight="650" fill="#eee" >Investigation</text>
+<text x="807" y="455" font-size="19" font-weight="400" fill="#bbb" >vehicle, injury</text>
+<rect x="1026" y="392" width="209" height="85" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="1045" y="428" font-size="20" font-weight="650" fill="#eee" >Award or settle</text>
+<text x="1045" y="455" font-size="19" font-weight="400" fill="#bbb" >~6 years at MACT</text>
+<circle cx="81" cy="503" r="6" fill="#ff8080"/>
+<text x="97" y="510" font-size="19" font-weight="400" fill="#bbb" >Fraud enters: planted vehicle, same vehicle in many accidents, fake injury or income, collusion</text>
+<text x="74" y="570" font-size="22" font-weight="650" fill="#eee" >Theft</text>
+<path d="M283 630h29" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<rect x="74" y="588" width="209" height="85" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="93" y="624" font-size="20" font-weight="650" fill="#eee" >Theft</text>
+<text x="93" y="651" font-size="19" font-weight="400" fill="#bbb" >FIR filed</text>
+<path d="M521 630h29" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<rect x="312" y="588" width="209" height="85" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="331" y="624" font-size="20" font-weight="650" fill="#eee" >Intimation</text>
+<text x="331" y="651" font-size="19" font-weight="400" fill="#bbb" >keys, RC, loan</text>
+<path d="M759 630h29" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<rect x="550" y="588" width="209" height="85" rx="13" fill="#162230" stroke="#479afa" stroke-width="3"/>
+<text x="569" y="624" font-size="20" font-weight="650" fill="#eee" >Investigation</text>
+<text x="569" y="651" font-size="19" font-weight="400" fill="#bbb" >owner and spot</text>
+<path d="M997 630h29" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<rect x="788" y="588" width="209" height="85" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="807" y="624" font-size="20" font-weight="650" fill="#eee" >Untraced report</text>
+<text x="807" y="651" font-size="19" font-weight="400" fill="#bbb" >from police</text>
+<rect x="1026" y="588" width="209" height="85" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="1045" y="624" font-size="20" font-weight="650" fill="#eee" >Settlement</text>
+<text x="1045" y="651" font-size="19" font-weight="400" fill="#bbb" >RC transfer, pay</text>
+<circle cx="81" cy="699" r="6" fill="#ff8080"/>
+<text x="97" y="706" font-size="19" font-weight="400" fill="#bbb" >Fraud enters: owner-arranged theft, vehicle sold or dismantled, keys withheld</text>
+</svg>

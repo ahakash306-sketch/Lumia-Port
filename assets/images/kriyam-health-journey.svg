@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="1024" viewBox="0 0 1310 1024" font-family="system-ui,sans-serif"><title>Kriyam belongs between the fraud flag and the committee decision</title><defs><marker id="arr" markerWidth="6" markerHeight="6" refX="10" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#58584f"/></marker></defs><rect width="1310" height="1024" rx="36" fill="#121212"/>
+<text x="74" y="91" font-size="25" font-weight="700" fill="#eee" >Kriyam belongs between the fraud flag and the committee decision</text>
+<path d="M264 220V271" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<path d="M414 174H466" fill="none" stroke="#58584f" stroke-width="2"  />
+<rect x="113" y="128" width="301" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="132" y="164" font-size="20" font-weight="650" fill="#eee" >1. Intake, pre-auth</text>
+<text x="132" y="191" font-size="19" font-weight="400" fill="#bbb" >Claim and documents in</text>
+<rect x="466" y="128" width="770" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="485" y="164" font-size="20" font-weight="650" fill="#eee" >Medi Assist leads</text>
+<text x="485" y="191" font-size="19" font-weight="400" fill="#bbb" >MAgnum, MAtrix, MAven IDP; ClaimFlow via portal and WhatsApp</text>
+<path d="M264 363V414" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<path d="M414 317H466" fill="none" stroke="#58584f" stroke-width="2"  />
+<rect x="113" y="271" width="301" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="132" y="307" font-size="20" font-weight="650" fill="#eee" >2. Adjudication</text>
+<text x="132" y="334" font-size="19" font-weight="400" fill="#bbb" >Apply policy and tariffs</text>
+<rect x="466" y="271" width="770" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="485" y="307" font-size="20" font-weight="650" fill="#eee" >Medi Assist leads</text>
+<text x="485" y="334" font-size="19" font-weight="400" fill="#bbb" >MAtrix rules engine and co-pilot; ClaimFlow auto-approves clean claims</text>
+<path d="M264 506V557" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<path d="M414 460H466" fill="none" stroke="#58584f" stroke-width="2"  />
+<rect x="113" y="414" width="301" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="132" y="450" font-size="20" font-weight="650" fill="#eee" >3. Fraud flag</text>
+<text x="132" y="477" font-size="19" font-weight="400" fill="#bbb" >Score every claim</text>
+<rect x="466" y="414" width="770" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="485" y="450" font-size="20" font-weight="650" fill="#eee" >Medi Assist leads</text>
+<text x="485" y="477" font-size="19" font-weight="400" fill="#bbb" >MAven Guard: 100% of claims, 180+ parameters; ClaimFlow SENTINEL score</text>
+<path d="M264 649V700" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<path d="M414 603H466" fill="none" stroke="#58584f" stroke-width="2"  />
+<rect x="113" y="557" width="301" height="92" rx="13" fill="#162230" stroke="#479afa" stroke-width="3"/>
+<text x="132" y="593" font-size="20" font-weight="650" fill="#eee" >4. Investigate</text>
+<text x="132" y="620" font-size="19" font-weight="400" fill="#bbb" >Desk, video, field</text>
+<rect x="466" y="557" width="770" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="485" y="593" font-size="20" font-weight="650" fill="#eee" >Kriyam</text>
+<text x="485" y="620" font-size="19" font-weight="400" fill="#bbb" >Field, video, MedWise checks; others leave this to adjusters</text>
+<path d="M264 792V843" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<path d="M414 746H466" fill="none" stroke="#58584f" stroke-width="2"  />
+<rect x="113" y="700" width="301" height="92" rx="13" fill="#162230" stroke="#479afa" stroke-width="3"/>
+<text x="132" y="736" font-size="20" font-weight="650" fill="#eee" >5. Committee decision</text>
+<text x="132" y="763" font-size="19" font-weight="400" fill="#bbb" >PMC or CRC approves</text>
+<rect x="466" y="700" width="770" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="485" y="736" font-size="20" font-weight="650" fill="#eee" >Kriyam</text>
+<text x="485" y="763" font-size="19" font-weight="400" fill="#bbb" >Evidence pack and audit trail; neither rival publishes one</text>
+<path d="M414 889H466" fill="none" stroke="#58584f" stroke-width="2"  />
+<rect x="113" y="843" width="301" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="132" y="879" font-size="20" font-weight="650" fill="#eee" >6. Learn</text>
+<text x="132" y="906" font-size="19" font-weight="400" fill="#bbb" >Outcomes tune rules</text>
+<rect x="466" y="843" width="770" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="485" y="879" font-size="20" font-weight="650" fill="#eee" >Shared</text>
+<text x="485" y="906" font-size="19" font-weight="400" fill="#bbb" >MAven Guard learns at scale; Kriyam Sentinel from each client’s outcomes</text>
+<path d="M113 889H80V460H113" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<text x="92" y="818.95" font-size="17" font-weight="400" fill="#bbb" >feedback</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="902" viewBox="0 0 1310 902" font-family="system-ui,sans-serif"><title>Only Kriyam aims to span onboarding to claims with all three capabilities</title><defs><marker id="arr" markerWidth="6" markerHeight="6" refX="10" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#58584f"/></marker></defs><rect width="1310" height="902" rx="36" fill="#121212"/>
+<text x="74" y="91" font-size="25" font-weight="700" fill="#eee" >Only Kriyam aims to span onboarding to claims with all three capabilities</text>
+<text x="74" y="125" font-size="19" font-weight="400" fill="#bbb" >Positions are our read of each vendor’s published features, Nov 2026</text>
+<rect x="720" y="183" width="457" height="294" fill="#202020"/>
+<path d="M263 183V770H1177" fill="none" stroke="#58584f" stroke-width="2"  />
+<path d="M720 183V770 M263 477H1177" fill="none" stroke="#444" stroke-width="1"  stroke-dasharray="6 7"/>
+<text x="107" y="477" font-size="19" font-weight="650" fill="#eee" text-anchor="middle" transform="rotate(-90 107 477)">Breadth: Investigate, Verify, Detect</text>
+<text x="720" y="835" font-size="20" font-weight="650" fill="#eee" text-anchor="middle">Where in the lifecycle they work</text>
+<text x="249" y="193" font-size="19" font-weight="400" fill="#bbb" text-anchor="end">Connected</text>
+<text x="249" y="767" font-size="19" font-weight="400" fill="#bbb" text-anchor="end">Single</text>
+<text x="263" y="803" font-size="19" font-weight="400" fill="#bbb" text-anchor="start">Onboarding / application</text>
+<text x="1177" y="803" font-size="19" font-weight="400" fill="#bbb" text-anchor="end">Claims / investigation</text>
+<text x="290" y="216" font-size="19" font-weight="400" fill="#bbb" text-anchor="start">Onboarding trust stacks</text>
+<text x="1151" y="216" font-size="19" font-weight="400" fill="#bbb" text-anchor="end">Connected claims investigation</text>
+<text x="290" y="752" font-size="19" font-weight="400" fill="#bbb" text-anchor="start">Onboarding point tools</text>
+<text x="1151" y="752" font-size="19" font-weight="400" fill="#bbb" text-anchor="end">Claims point tools</text>
+<circle cx="537" cy="371" r="11" fill="none" stroke="#58584f" stroke-width="3" stroke-dasharray="none"/>
+<text x="557" y="378" font-size="21" font-weight="400" fill="#bbb" >IDfy</text>
+<text x="557" y="407" font-size="18" font-weight="400" fill="#bbb" >moving into claims</text>
+<circle cx="1012" cy="428" r="11" fill="none" stroke="#58584f" stroke-width="3" stroke-dasharray="none"/>
+<text x="1032" y="435" font-size="21" font-weight="400" fill="#bbb" >Medi Assist</text>
+<text x="1032" y="406" font-size="18" font-weight="400" fill="#bbb" >health only</text>
+<circle cx="446" cy="575" r="11" fill="none" stroke="#58584f" stroke-width="3" stroke-dasharray="none"/>
+<text x="466" y="582" font-size="21" font-weight="400" fill="#bbb" >HyperVerge</text>
+<text x="466" y="611" font-size="18" font-weight="400" fill="#bbb" >direct rival at KYC</text>
+<circle cx="674" cy="594" r="11" fill="none" stroke="#58584f" stroke-width="3" stroke-dasharray="none"/>
+<text x="694" y="601" font-size="21" font-weight="400" fill="#bbb" >URVA</text>
+<circle cx="537" cy="701" r="11" fill="none" stroke="#58584f" stroke-width="3" stroke-dasharray="none"/>
+<text x="557" y="708" font-size="21" font-weight="400" fill="#bbb" >KlearStack</text>
+<circle cx="1040" cy="653" r="11" fill="none" stroke="#58584f" stroke-width="3" stroke-dasharray="none"/>
+<text x="1060" y="660" font-size="21" font-weight="400" fill="#bbb" >ClaimFlow</text>
+<path d="M615 371h80" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<path d="M361 278H685" fill="none" stroke="#479afa" stroke-width="6"  stroke-dasharray="10 10" stroke-linecap="round"/>
+<path d="M746 278H1079" fill="none" stroke="#479afa" stroke-width="9"  stroke-linecap="round"/>
+<circle cx="361" cy="278" r="12" fill="none" stroke="#479afa" stroke-width="3"/>
+<circle cx="1079" cy="278" r="12" fill="none" stroke="#479afa" stroke-width="3"/>
+<text x="720" y="258" font-size="22" font-weight="700" fill="#eee" text-anchor="middle">Kriyam</text>
+<text x="361" y="317" font-size="19" font-weight="400" fill="#bbb" >KYC framework (status to confirm)</text>
+<text x="1079" y="317" font-size="19" font-weight="400" fill="#bbb" text-anchor="end">Field + Studio + Sentinel (live)</text>
+</svg>

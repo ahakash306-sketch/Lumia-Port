@@ -94,12 +94,12 @@ window.originalCasePages = {
     <div><blockquote>“Is this evidence complete and genuine, or does it go back?”</blockquote><p>Reviewer / QC Analyst</p></div>
     <div><blockquote>“If IRDAI inspects us tomorrow, can I prove every control ran?”</blockquote><p>Compliance / FMU Head</p></div>
   </div>
-  <figure class="kriyam-figure"><img src="assets/images/kriyam-claim-journey.webp" alt="Claim journey from onboarding KYC through referral, investigation, verification, review and reporting, with the roles involved at each step." loading="lazy"><figcaption>Mapping personas onto the claim journey showed every decision rests on evidence the investigation stage collects — and exposed the reviewer's send-back loop as the hidden bottleneck.</figcaption></figure>
+  <figure class="kriyam-figure"><img src="assets/images/kriyam-claim-journey.svg" alt="Claim journey from onboarding KYC through referral, investigation, verification, review and reporting, with the roles involved at each step." loading="lazy"><figcaption>Mapping personas onto the claim journey showed every decision rests on evidence the investigation stage collects — and exposed the reviewer's send-back loop as the hidden bottleneck.</figcaption></figure>
   <h3>The competitive landscape</h3>
   <p>I deep-dived six direct rivals and eight motor specialists, feature by feature. Each covers one slice — identity at onboarding, health claim scoring, field tracking, or document forensics.</p>
   <p>None connects onboarding red flags, field evidence, document forensics and cross-case patterns in one audit trail. That corner is where Kriyam has room to itself.</p>
-  <figure class="kriyam-figure"><img src="assets/images/kriyam-policy-landscape.webp" alt="Competitive positioning matrix comparing lifecycle coverage and connections across investigation, verification and detection." loading="lazy"><figcaption>Across the policy lifecycle, only Kriyam aims to span onboarding to claims.</figcaption></figure>
-  <figure class="kriyam-figure"><img src="assets/images/kriyam-motor-landscape.webp" alt="Motor competitor map comparing damage estimation and fraud investigation, from point checks to connected workflows." loading="lazy"><figcaption>In motor, specialists estimate damage; none runs the investigation.</figcaption></figure>
+  <figure class="kriyam-figure"><img src="assets/images/kriyam-policy-landscape.svg" alt="Competitive positioning matrix comparing lifecycle coverage and connections across investigation, verification and detection." loading="lazy"><figcaption>Across the policy lifecycle, only Kriyam aims to span onboarding to claims.</figcaption></figure>
+  <figure class="kriyam-figure"><img src="assets/images/kriyam-motor-landscape.svg" alt="Motor competitor map comparing damage estimation and fraud investigation, from point checks to connected workflows." loading="lazy"><figcaption>In motor, specialists estimate damage; none runs the investigation.</figcaption></figure>
   <h3>The insight: two open seats</h3>
   <p>Setting personas against competitors showed which users every rival already courts, and which nobody does. Kriyam is the only product designing for the whole claim investigation team.</p>
   <div class="source-grid kriyam-research-grid">
@@ -107,8 +107,8 @@ window.originalCasePages = {
     <div><p class="kriyam-eyebrow">Open seat</p><h4>The Compliance Head</h4><p>None of the competitors lead with fraud-framework evidence. Reports still take days of manual reconstruction.</p></div>
     <div><p class="kriyam-eyebrow">Crowded</p><h4>Analysts &amp; underwriters</h4><p>Won on trust, not features — every flag needs a visible reason, not just a score.</p></div>
   </div>
-  <figure class="kriyam-figure"><img src="assets/images/kriyam-health-journey.webp" alt="Health claims journey from intake to outcome, highlighting Kriyam’s investigation step." loading="lazy"><figcaption>Health: sit between the fraud flag and the committee decision, alongside TPA engines — not against them.</figcaption></figure>
-  <figure class="kriyam-figure"><img src="assets/images/kriyam-motor-journey.webp" alt="Separate motor claims workflows for own damage, third-party claims and theft." loading="lazy"><figcaption>Motor: in third-party and theft claims, an investigation decides the outcome — that's the entry point.</figcaption></figure>
+  <figure class="kriyam-figure"><img src="assets/images/kriyam-health-journey.svg" alt="Health claims journey from intake to outcome, highlighting Kriyam’s investigation step." loading="lazy"><figcaption>Health: sit between the fraud flag and the committee decision, alongside TPA engines — not against them.</figcaption></figure>
+  <figure class="kriyam-figure"><img src="assets/images/kriyam-motor-journey.svg" alt="Separate motor claims workflows for own damage, third-party claims and theft." loading="lazy"><figcaption>Motor: in third-party and theft claims, an investigation decides the outcome — that's the entry point.</figcaption></figure>
   <h3>From gaps to a roadmap</h3>
   <p>I sorted every gap into proof, product, UX and positioning, then ordered 12 growth paths by three rules: start where no competitor sits, fix what blocks trust before adding scope, and enter contested ground only with proof in hand.</p>
   <div class="source-grid kriyam-research-grid">
@@ -117,7 +117,7 @@ window.originalCasePages = {
     <div><h4>UX</h4><p>“Custom build” perception; flags shown without reasons</p></div>
     <div><h4>Positioning</h4><p>Product names and claims inconsistent across materials</p></div>
   </div>
-  <figure class="kriyam-figure"><img src="assets/images/kriyam-roadmap.webp" alt="Twelve growth paths grouped across now, next and later, with compliance evidence and faster review highlighted." loading="lazy"><figcaption>The two highlighted paths — an evidence pack for compliance and a faster review screen — serve the open seats first.</figcaption></figure>
+  <figure class="kriyam-figure"><img src="assets/images/kriyam-roadmap.svg" alt="Twelve growth paths grouped across now, next and later, with compliance evidence and faster review highlighted." loading="lazy"><figcaption>The two highlighted paths — an evidence pack for compliance and a faster review screen — serve the open seats first.</figcaption></figure>
   
 </section>
 <div class="kriyam-section-heading"><h2>the Outcome</h2></div>

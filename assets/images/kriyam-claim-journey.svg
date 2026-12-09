@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="1174" viewBox="0 0 1310 1174" font-family="system-ui,sans-serif"><title>Every decision rests on evidence the investigation stage collects</title><defs><marker id="arr" markerWidth="6" markerHeight="6" refX="10" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#58584f"/></marker></defs><rect width="1310" height="1174" rx="36" fill="#121212"/>
+<text x="74" y="91" font-size="25" font-weight="700" fill="#eee" >Every decision rests on evidence the investigation stage collects</text>
+<path d="M264 220V271" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<path d="M414 174H466" fill="none" stroke="#58584f" stroke-width="2"  />
+<rect x="113" y="128" width="301" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="132" y="164" font-size="20" font-weight="650" fill="#eee" >1. Onboarding KYC</text>
+<text x="132" y="191" font-size="19" font-weight="400" fill="#bbb" >Before policy issue</text>
+<rect x="466" y="128" width="770" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="485" y="164" font-size="20" font-weight="650" fill="#eee" >Underwriter (11)</text>
+<text x="485" y="191" font-size="19" font-weight="400" fill="#bbb" >Clears the refer queue; red flags go into the policy file</text>
+<path d="M264 363V414" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<path d="M414 317H466" fill="none" stroke="#58584f" stroke-width="2"  />
+<rect x="113" y="271" width="301" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="132" y="307" font-size="20" font-weight="650" fill="#eee" >2. Refer and route</text>
+<text x="132" y="334" font-size="19" font-weight="400" fill="#bbb" >Claim reaches the FCU</text>
+<rect x="466" y="271" width="770" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="485" y="307" font-size="20" font-weight="650" fill="#eee" >FCU Manager (4) · Fraud Analyst (10)</text>
+<text x="485" y="334" font-size="19" font-weight="400" fill="#bbb" >Manager routes to desk, video or field; analyst sends Sentinel alerts</text>
+<path d="M264 506V557" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<path d="M414 460H466" fill="none" stroke="#58584f" stroke-width="2"  />
+<rect x="113" y="414" width="301" height="92" rx="13" fill="#162230" stroke="#479afa" stroke-width="3"/>
+<text x="132" y="450" font-size="20" font-weight="650" fill="#eee" >3. Investigate</text>
+<text x="132" y="477" font-size="19" font-weight="400" fill="#bbb" >Collect the evidence</text>
+<rect x="466" y="414" width="770" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="485" y="450" font-size="20" font-weight="650" fill="#eee" >Field Executive (7) · Calling and Video Executive (8)</text>
+<text x="485" y="477" font-size="19" font-weight="400" fill="#bbb" >Field visits with geo-tagged evidence, or recorded video calls</text>
+<path d="M264 649V700" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<path d="M414 603H466" fill="none" stroke="#58584f" stroke-width="2"  />
+<rect x="113" y="557" width="301" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="132" y="593" font-size="20" font-weight="650" fill="#eee" >4. Verify</text>
+<text x="132" y="620" font-size="19" font-weight="400" fill="#bbb" >Forensic document checks</text>
+<rect x="466" y="557" width="770" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="485" y="593" font-size="20" font-weight="650" fill="#eee" >Document Analyst (9)</text>
+<text x="485" y="620" font-size="19" font-weight="400" fill="#bbb" >DocWise and MedWise flags, with reasons, added to the case</text>
+<path d="M264 792V843" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<path d="M414 746H466" fill="none" stroke="#58584f" stroke-width="2"  />
+<rect x="113" y="700" width="301" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="132" y="736" font-size="20" font-weight="650" fill="#eee" >5. Review</text>
+<text x="132" y="763" font-size="19" font-weight="400" fill="#bbb" >Accept or send back</text>
+<rect x="466" y="700" width="770" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="485" y="736" font-size="20" font-weight="650" fill="#eee" >FCU Reviewer / QC Analyst (5)</text>
+<text x="485" y="763" font-size="19" font-weight="400" fill="#bbb" >Checks evidence is complete and genuine before it goes up</text>
+<path d="M414 889H466" fill="none" stroke="#58584f" stroke-width="2"  />
+<rect x="113" y="843" width="301" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="132" y="879" font-size="20" font-weight="650" fill="#eee" >6. Decide and report</text>
+<text x="132" y="906" font-size="19" font-weight="400" fill="#bbb" >Decision and FMF reports</text>
+<rect x="466" y="843" width="770" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="485" y="879" font-size="20" font-weight="650" fill="#eee" >FCU/RCU Head (1) · Compliance/FMU Head (2)</text>
+<text x="485" y="906" font-size="19" font-weight="400" fill="#bbb" >Sign off findings; board and FMF reports with the audit trail</text>
+<path d="M113 746H80V460H113" fill="none" stroke="#58584f" stroke-width="2" marker-end="url(#arr)" />
+<text x="92" y="675.9499999999999" font-size="17" font-weight="400" fill="#bbb" >send back</text>
+<text x="280" y="254" font-size="18" font-weight="400" fill="#bbb" >red flags carry into the claim file</text>
+<rect x="113" y="995" width="1123" height="92" rx="13" fill="#121212" stroke="#505047" stroke-width="2"/>
+<text x="132" y="1031" font-size="20" font-weight="650" fill="#eee" >Under every stage</text>
+<text x="132" y="1058" font-size="19" font-weight="400" fill="#bbb" >Client Admin (6) configures users, forms and rules · CISO/DPO (3) clears data handling and hosting</text>
+</svg>

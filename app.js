@@ -25,7 +25,7 @@ const icon = (name) => {
 };
 const arrow = `<span class="circle">${icon("right")}</span>`;
 const socials = () =>
-  `<div class="socials"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/akash-h-11946b16b/">LinkedIn <span>${icon("external")}</span></a><a target="_blank" rel="noopener noreferrer" href="https://medium.com/@ahakash306">medium <span>${icon("external")}</span></a><a target="_blank" rel="noopener noreferrer" href="https://www.behance.net/akashhossain">behance <span>${icon("external")}</span></a><a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/15d1WyWqXbAu16l9hgEvR_hpcjgxs_jM3/view?usp=sharing">resume <span>${icon("download")}</span></a></div>`;
+  `<div class="socials"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/akash-h-11946b16b/">LinkedIn <span>${icon("external")}</span></a><a target="_blank" rel="noopener noreferrer" href="https://medium.com/@ahakash306">medium <span>${icon("external")}</span></a><a target="_blank" rel="noopener noreferrer" href="https://www.behance.net/akashhossain">behance <span>${icon("external")}</span></a><a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/16cJEkVXbvvtfOKsmlJ0-JrdCQdTKkgGm/view?usp=sharing">resume <span>${icon("download")}</span></a></div>`;
 const projects = [
   {
     id: "workspace",
@@ -136,10 +136,15 @@ function render(route = location.hash.slice(1) || "home") {
     ? casePage(view.slice(5))
     : view === "home"
       ? home()
-      : `<div class="hub">${mast(view)}<div class="panorama ${view === "about" ? "about-panorama" : ""}" tabindex="0" aria-label="${view} content${view === "about" ? " — scroll horizontally for journey" : ""}">${view === "works" ? works() : view === "about" ? about() : view === "connect" ? connect() : tiles()}</div></div>`;
+      : `<div class="hub">${mast(view)}<div class="panorama ${view === "about" ? "about-panorama" : ""}" tabindex="0" aria-label="${view} content${view === "about" ? " — scroll vertically within columns or horizontally between them" : ""}">${view === "works" ? works() : view === "about" ? about() : view === "connect" ? connect() : tiles()}</div></div>`;
   main.querySelectorAll(".column").forEach((column) => {
     const heading = column.querySelector(":scope > h2");
     if (!heading) return;
+    if (view === "about") {
+      column.tabIndex = 0;
+      column.setAttribute("aria-label", heading.textContent);
+      return;
+    }
     const body = document.createElement("div");
     body.className = "column-body";
     body.tabIndex = 0;
@@ -645,7 +650,20 @@ main.addEventListener(
     const pan =
       e.target.closest(".hub")?.querySelector(".panorama") ||
       e.target.closest(".case-layout");
-    if (!pan || pan.scrollWidth <= pan.clientWidth + 1) return;
+    if (!pan) return;
+    if (pan.classList.contains("about-panorama")) {
+      const column = e.target.closest(".column");
+      // Keep diagonal vertical gestures from moving the desktop panorama.
+      if (e.deltaX && getComputedStyle(pan).overflowX === "auto") {
+        e.preventDefault();
+        if (column) {
+          const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? column.clientHeight : 1;
+          column.scrollBy({ top: e.deltaY * unit, behavior: "instant" });
+        }
+      }
+      return;
+    }
+    if (pan.scrollWidth <= pan.clientWidth + 1) return;
     const inner = e.target.closest(".column-body,.case-content,.case-facts");
     if (inner && inner.scrollHeight > inner.clientHeight + 1) {
       const remaining =

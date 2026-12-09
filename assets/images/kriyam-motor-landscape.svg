@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="902" viewBox="0 0 1310 902" font-family="system-ui,sans-serif"><title>Motor specialists estimate damage; none runs the investigation</title><defs><marker id="arr" markerWidth="6" markerHeight="6" refX="10" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#58584f"/></marker></defs><rect width="1310" height="902" rx="36" fill="#121212"/>
+<text x="74" y="91" font-size="25" font-weight="700" fill="#eee" >Motor specialists estimate damage; none runs the investigation</text>
+<text x="74" y="125" font-size="19" font-weight="400" fill="#bbb" >Positions are our read of each vendor’s published features, Dec 2026</text>
+<rect x="720" y="183" width="457" height="294" fill="#202020"/>
+<path d="M263 183V770H1177" fill="none" stroke="#58584f" stroke-width="2"  />
+<path d="M720 183V770 M263 477H1177" fill="none" stroke="#444" stroke-width="1"  stroke-dasharray="6 7"/>
+<text x="107" y="477" font-size="19" font-weight="650" fill="#eee" text-anchor="middle" transform="rotate(-90 107 477)">Depth: single check to full workflow</text>
+<text x="720" y="835" font-size="20" font-weight="650" fill="#eee" text-anchor="middle">What they answer</text>
+<text x="249" y="193" font-size="19" font-weight="400" fill="#bbb" text-anchor="end">Workflow</text>
+<text x="249" y="767" font-size="19" font-weight="400" fill="#bbb" text-anchor="end">Single check</text>
+<text x="263" y="803" font-size="19" font-weight="400" fill="#bbb" text-anchor="start">How much is the damage?</text>
+<text x="1177" y="803" font-size="19" font-weight="400" fill="#bbb" text-anchor="end">Is the claim genuine?</text>
+<text x="290" y="216" font-size="19" font-weight="400" fill="#bbb" text-anchor="start">Claims-to-repair workflows</text>
+<text x="1151" y="216" font-size="19" font-weight="400" fill="#bbb" text-anchor="end">Investigation workflows</text>
+<text x="290" y="752" font-size="19" font-weight="400" fill="#bbb" text-anchor="start">Damage estimation tools</text>
+<text x="1151" y="752" font-size="19" font-weight="400" fill="#bbb" text-anchor="end">Fraud data and checks</text>
+<circle cx="492" cy="280" r="11" fill="none" stroke="#58584f" stroke-width="3" stroke-dasharray="none"/>
+<text x="512" y="287" font-size="21" font-weight="400" fill="#bbb" >Roadzen</text>
+<text x="512" y="316" font-size="18" font-weight="400" fill="#bbb" >claims to repair</text>
+<circle cx="949" cy="297" r="15" fill="#21354c" stroke="#479afa" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="969" y="304" font-size="21" font-weight="650" fill="#eee" >Kriyam</text>
+<text x="969" y="333" font-size="18" font-weight="400" fill="#bbb" >OD, TP, theft (modeled)</text>
+<circle cx="394" cy="411" r="11" fill="none" stroke="#58584f" stroke-width="3" stroke-dasharray="none"/>
+<text x="414" y="418" font-size="21" font-weight="400" fill="#bbb" >Insurers’ surveyor apps</text>
+<circle cx="377" cy="541" r="11" fill="none" stroke="#58584f" stroke-width="3" stroke-dasharray="none"/>
+<text x="397" y="548" font-size="21" font-weight="400" fill="#bbb" >Claim Genius</text>
+<circle cx="574" cy="598" r="11" fill="none" stroke="#58584f" stroke-width="3" stroke-dasharray="none"/>
+<text x="594" y="605" font-size="21" font-weight="400" fill="#bbb" >CamCom</text>
+<circle cx="345" cy="680" r="11" fill="none" stroke="#58584f" stroke-width="3" stroke-dasharray="none"/>
+<text x="365" y="687" font-size="21" font-weight="400" fill="#bbb" >ClearQuote</text>
+<circle cx="525" cy="688" r="11" fill="none" stroke="#58584f" stroke-width="3" stroke-dasharray="none"/>
+<text x="545" y="695" font-size="21" font-weight="400" fill="#bbb" >Inspektlabs</text>
+<text x="545" y="724" font-size="18" font-weight="400" fill="#bbb" >checks images</text>
+<circle cx="1014" cy="574" r="11" fill="none" stroke="#58584f" stroke-width="3" stroke-dasharray="none"/>
+<text x="1034" y="581" font-size="21" font-weight="400" fill="#bbb" >Shift Technology</text>
+<text x="1034" y="610" font-size="18" font-weight="400" fill="#bbb" >global reference</text>
+<circle cx="916" cy="647" r="11" fill="none" stroke="#58584f" stroke-width="3" stroke-dasharray="none"/>
+<text x="936" y="654" font-size="21" font-weight="400" fill="#bbb" >IIB</text>
+<text x="936" y="683" font-size="18" font-weight="400" fill="#bbb" >industry data lookup</text>
+</svg>
